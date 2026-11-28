@@ -7,6 +7,12 @@ Each release is a tag; the zip, its `SHA256SUMS` and a build-provenance attestat
 published from it. 0.1.0 to 0.4.0 were released privately, under MIT, before this repository
 went public; their notes are kept below.
 
+## Unreleased
+
+Changed
+- byovox is licensed under MIT again, replacing PolyForm Noncommercial 1.0.0. Releases 0.5.0 to
+  0.8.0 keep the license they shipped with.
+
 ## 0.8.0 — 2026-11-18
 
 Added

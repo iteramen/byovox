@@ -2,7 +2,7 @@
 
 [![ci](https://img.shields.io/github/actions/workflow/status/iteramen/byovox/ci.yml?branch=main&label=ci)](https://github.com/iteramen/byovox/actions/workflows/ci.yml)
 [![release](https://img.shields.io/github/v/release/iteramen/byovox)](https://github.com/iteramen/byovox/releases)
-[![license](https://img.shields.io/badge/license-PolyForm%20Noncommercial-blue)](LICENSE)
+[![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 **Hold a key. Talk. Let go. Your words get typed into whatever window you're in.**
 
@@ -248,8 +248,7 @@ Full threat model: [SECURITY.md](SECURITY.md). Windows specifics:
 [docs/platform-windows.md](docs/platform-windows.md). How it works:
 [docs/design.md](docs/design.md).
 
-License: [PolyForm Noncommercial 1.0.0](LICENSE). Free for personal use and for noncommercial
-organisations; any commercial use needs a license — byovox.licensing@gmail.com.
+License: [MIT](LICENSE).
 
 ## Read selected text aloud (Windows)
 
