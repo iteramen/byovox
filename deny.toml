@@ -28,11 +28,6 @@ allow = [
 ]
 confidence-threshold = 0.8
 
-# byovox's own licence, for byovox alone: a dependency carrying it must still fail.
-[[licenses.exceptions]]
-crate = "byovox"
-allow = ["PolyForm-Noncommercial-1.0.0"]
-
 [bans]
 multiple-versions = "warn"
 wildcards = "deny"

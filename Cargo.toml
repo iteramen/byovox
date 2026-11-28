@@ -5,7 +5,7 @@ edition = "2024"
 # muda needs 1.92 on Linux.
 rust-version = "1.92"
 description = "Push-to-talk dictation against a speech-to-text server you run"
-license = "PolyForm-Noncommercial-1.0.0"
+license = "MIT"
 repository = "https://github.com/iteramen/byovox"
 readme = "README.md"
 keywords = ["dictation", "speech-to-text", "whisper", "push-to-talk", "hotkey"]
